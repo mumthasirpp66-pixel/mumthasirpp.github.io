@@ -1,0 +1,17 @@
+STORE LISTING
+Name: Auto Chettan: Kerala Auto Game
+Short: Kerala-yil auto odikkoo, aalkkare kayattoo, fare vaangoo!
+Full: Drive an autorickshaw around a Kerala-style open-world town. Pick up passengers, drop them at the chaya kada, bus stand or boat jetty, and earn fares. Watch out for buses and traffic.
+
+STEPS
+1. Put your email in privacy.html.
+2. github.com: create a repository named YOURNAME.github.io and upload every file here (including .nojekyll).
+3. Open https://YOURNAME.github.io and check the game works.
+4. pwabuilder.com: enter that link > Package for stores > Android. Download the zip.
+5. KEEP the signing key file and its passwords safe. Without them updating is hard.
+6. Upload assetlinks.json from that zip to .well-known/assetlinks.json in the repository.
+7. play.google.com/console: pay US$25, verify identity.
+8. Upload the .aab to Closed testing. 12 testers must stay opted in for 14 days (new personal accounts).
+9. Add icon-512.png, feature-1024x500.png, at least 2 phone screenshots, and the privacy link https://YOURNAME.github.io/privacy.html
+10. Apply for production access.
+After the first upload, add the Play app-signing SHA-256 (Play Console > App integrity) to assetlinks.json too.
